@@ -6,6 +6,8 @@ Verity Flow turns unstructured customer content into a validated, structured ana
 
 > Portfolio project demonstrating a production-style AI SaaS workflow with Next.js, TypeScript, structured model output, streaming UI, and human-in-the-loop review.
 
+**[View the live demo](https://verity-flow-phi.vercel.app/queue)**
+
 ## Portfolio preview
 
 The final portfolio set is generated from the seeded demo data.
