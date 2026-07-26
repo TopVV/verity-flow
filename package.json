@@ -1,0 +1,45 @@
+{
+  "name": "verity-flow",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "eslint",
+    "test:e2e": "start-server-and-test 'next dev --port 3199' http://localhost:3199 'CYPRESS_BASE_URL=http://localhost:3199 cypress run --browser electron'",
+    "test:e2e:open": "cypress open",
+    "screenshots": "npm run build && start-server-and-test 'next start --port 3101' http://localhost:3101 'cypress run --browser chrome --config-file cypress.portfolio.config.ts'"
+  },
+  "dependencies": {
+    "@hookform/resolvers": "^5.2.2",
+    "@mantine/core": "^9.4.2",
+    "@mantine/hooks": "^9.4.2",
+    "@mantine/modals": "^9.4.2",
+    "@mantine/notifications": "^9.4.2",
+    "@mantine/spotlight": "^9.4.2",
+    "@tabler/icons-react": "^3.45.0",
+    "@tanstack/react-query": "^5.101.4",
+    "date-fns": "^4.4.0",
+    "next": "16.2.11",
+    "openai": "^6.49.0",
+    "react": "19.2.4",
+    "react-dom": "19.2.4",
+    "react-hook-form": "^7.83.0",
+    "zod": "^4.4.3"
+  },
+  "devDependencies": {
+    "@types/node": "^20",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "cypress": "^15.19.0",
+    "eslint": "^9",
+    "eslint-config-next": "16.2.11",
+    "start-server-and-test": "^3.0.11",
+    "typescript": "^5"
+  },
+  "overrides": {
+    "postcss": "8.5.23",
+    "sharp": "0.35.3"
+  }
+}
